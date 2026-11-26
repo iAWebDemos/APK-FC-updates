@@ -1,5 +1,13 @@
 {
-  "versionCode": 83,
-  "versionName": "1.8.31",
-  "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk"
+  "versionCode": 96,
+  "versionName": "1.8.44",
+  "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
+  "package": "com.owltv.app",
+  "notes": [
+    "Ficha y backdrop de la película también en la pantalla principal, al navegar.",
+    "Backdrop a alta resolución (1920x1080), sin pixelar.",
+    "Estrella de favoritos visible en la ficha y en la carátula.",
+    "Las actualizaciones se descargan solas al arrancar y abren el instalador."
+  ],
+  "publishedAt": "2026-11-26"
 }
