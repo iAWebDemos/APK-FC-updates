@@ -1,14 +1,13 @@
 {
-  "versionCode": 97,
-  "versionName": "1.8.45",
+  "versionCode": 98,
+  "versionName": "1.8.46",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Arregla el arranque en instalaciones nuevas: la pantalla de login ya no queda tapada por el logo.",
-    "El teclado del login vuelve a funcionar (no se oculta si no hay sesión).",
-    "No muestra avisos de actualización hasta haber iniciado sesión.",
-    "Guía accesible aunque el proveedor tarde en cargar los canales.",
-    "Eliminado el diálogo de actualización duplicado del reproductor original."
+    "Estabilidad al navegar por los menús: protección ante errores y registro OWLCRASH.",
+    "Caché de logos y fondos limitada para evitar quedarse sin memoria en NVIDIA Shield y TV Box.",
+    "Comprobación de grupos y ajustes para que un índice fuera de rango no cierre la app.",
+    "Mantiene todo lo de 1.8.45: login arranque, ficha/backdrop, favoritos, reanudar y actualización automática."
   ],
   "publishedAt": "2026-11-27"
 }

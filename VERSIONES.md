@@ -39,3 +39,4 @@
 | 1.8.31 | 83 | OWL-TV-1.8.31-build83.apk | Publicada (latest) | Descripción del programa visible en la lista de canales (debajo del título) |
 | 1.8.44 | 96 | latest.apk | Publicada (latest) | Ficha y backdrop en la pantalla principal, backdrop 1920x1080 sin pixelar, estrella de favoritos visible, actualización automática con instalador |
 | 1.8.45 | 97 | latest.apk | Publicada (latest) | Arregla login tapado por el logo en instalaciones nuevas, teclado del login, avisos de actualización solo tras iniciar sesión, guía con proveedor lento y diálogo de actualización duplicado |
+| 1.8.46 | 98 | latest.apk | Publicada (latest) | Estabilidad de menús, caché limitada de imágenes y protección de teclas (posible crash en NVIDIA Shield) |
