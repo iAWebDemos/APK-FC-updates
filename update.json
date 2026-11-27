@@ -1,13 +1,14 @@
 {
-  "versionCode": 96,
-  "versionName": "1.8.44",
+  "versionCode": 97,
+  "versionName": "1.8.45",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Ficha y backdrop de la película también en la pantalla principal, al navegar.",
-    "Backdrop a alta resolución (1920x1080), sin pixelar.",
-    "Estrella de favoritos visible en la ficha y en la carátula.",
-    "Las actualizaciones se descargan solas al arrancar y abren el instalador."
+    "Arregla el arranque en instalaciones nuevas: la pantalla de login ya no queda tapada por el logo.",
+    "El teclado del login vuelve a funcionar (no se oculta si no hay sesión).",
+    "No muestra avisos de actualización hasta haber iniciado sesión.",
+    "Guía accesible aunque el proveedor tarde en cargar los canales.",
+    "Eliminado el diálogo de actualización duplicado del reproductor original."
   ],
-  "publishedAt": "2026-11-26"
+  "publishedAt": "2026-11-27"
 }
