@@ -1,11 +1,11 @@
 {
-  "versionCode": 100,
-  "versionName": "1.8.48",
+  "versionCode": 101,
+  "versionName": "1.8.49",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
     "Corregido el crash de NVIDIA Shield: canales sin identificador EPG provocaban NullPointerException al abrir la guía o el panel.",
-    "Todas las consultas de EPG comprueban que el canal tenga ID válido.",
+    "Protección doble: en OwlPanel y dentro de EpgData.current, para cualquier pantalla.",
     "Mantiene el informe automático de errores de la 1.8.47."
   ],
   "publishedAt": "2026-11-28"
