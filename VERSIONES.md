@@ -41,3 +41,4 @@
 | 1.8.45 | 97 | latest.apk | Publicada (latest) | Arregla login tapado por el logo en instalaciones nuevas, teclado del login, avisos de actualización solo tras iniciar sesión, guía con proveedor lento y diálogo de actualización duplicado |
 | 1.8.46 | 98 | latest.apk | Publicada (latest) | Estabilidad de menús, caché limitada de imágenes y protección de teclas (posible crash en NVIDIA Shield) |
 | 1.8.47 | 99 | latest.apk | Publicada (latest) | Informe automático de crashes (modelo/Android/versión/stack) sin ADB; errores de navegación; arreglo guía sobre login |
+| 1.8.48 | 100 | latest.apk | Publicada (latest) | Fix crash NVIDIA Shield: canales sin EPG id provocaban NPE en EpgData.current al abrir guía/panel. Consultas EPG con ID validado |
