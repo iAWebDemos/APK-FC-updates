@@ -1,13 +1,13 @@
 {
-  "versionCode": 98,
-  "versionName": "1.8.46",
+  "versionCode": 99,
+  "versionName": "1.8.47",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Estabilidad al navegar por los menús: protección ante errores y registro OWLCRASH.",
-    "Caché de logos y fondos limitada para evitar quedarse sin memoria en NVIDIA Shield y TV Box.",
-    "Comprobación de grupos y ajustes para que un índice fuera de rango no cierre la app.",
-    "Mantiene todo lo de 1.8.45: login arranque, ficha/backdrop, favoritos, reanudar y actualización automática."
+    "Informe automático de errores: si la app falla, envía el detalle sola (modelo, Android, versión y stack) sin que el tester haga nada.",
+    "También envía errores de navegación aunque no lleguen a cerrar la app.",
+    "Mantiene las mejoras de estabilidad y memoria de la 1.8.46.",
+    "Arreglado que la guía vacía pudiera mostrarse sobre el login."
   ],
-  "publishedAt": "2026-11-27"
+  "publishedAt": "2026-11-28"
 }
