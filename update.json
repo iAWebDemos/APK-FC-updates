@@ -1,12 +1,18 @@
 {
-  "versionCode": 101,
-  "versionName": "1.8.49",
+  "versionCode": 112,
+  "versionName": "1.8.60",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Corregido el crash de NVIDIA Shield: canales sin identificador EPG provocaban NullPointerException al abrir la guía o el panel.",
-    "Protección doble: en OwlPanel y dentro de EpgData.current, para cualquier pantalla.",
-    "Mantiene el informe automático de errores de la 1.8.47."
+    "Nueva pantalla de login en Java, con logo, botón oscuro y versión de la app.",
+    "Arranque limpio: logo de inicio y después login con logo, sin pantallas intermedias.",
+    "Atrás: guía → carpetas → menú → salir; Derecha: menú → carpetas → canales.",
+    "Eliminado el menú lateral de iconos; queda el menú de logo y texto.",
+    "Grupos: los canales se previsualizan al mover el foco y ya no se reproduce el primero al cambiar de grupo.",
+    "Botones del reproductor activos: Buscar, Lista de canales, Audio y Subtítulos; el resto muestra aviso.",
+    "Salir movido al final de Ajustes, debajo de Sobre la app.",
+    "Caducidad: muestra «Ilimitada» cuando el proveedor no facilita fecha.",
+    "Incluye ficha de película con backdrop, favoritos, reanudar posición y mejoras de estabilidad."
   ],
-  "publishedAt": "2026-11-28"
+  "publishedAt": "2026-11-29"
 }
