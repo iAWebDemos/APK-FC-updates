@@ -1,18 +1,17 @@
 {
-  "versionCode": 112,
-  "versionName": "1.8.60",
+  "versionCode": 113,
+  "versionName": "1.8.61",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Nueva pantalla de login en Java, con logo, botón oscuro y versión de la app.",
-    "Arranque limpio: logo de inicio y después login con logo, sin pantallas intermedias.",
-    "Atrás: guía → carpetas → menú → salir; Derecha: menú → carpetas → canales.",
-    "Eliminado el menú lateral de iconos; queda el menú de logo y texto.",
-    "Grupos: los canales se previsualizan al mover el foco y ya no se reproduce el primero al cambiar de grupo.",
-    "Botones del reproductor activos: Buscar, Lista de canales, Audio y Subtítulos; el resto muestra aviso.",
-    "Salir movido al final de Ajustes, debajo de Sobre la app.",
-    "Caducidad: muestra «Ilimitada» cuando el proveedor no facilita fecha.",
-    "Incluye ficha de película con backdrop, favoritos, reanudar posición y mejoras de estabilidad."
+    "Arranque con logo y barra de carga hasta que aparece el login.",
+    "Login en Java con logo, botón oscuro y versión de la app.",
+    "Caducidad: muestra «Ilimitada» cuando el proveedor no da fecha.",
+    "Salir al final de Ajustes, debajo de Sobre la app.",
+    "Navegación: Atrás guía → carpetas → menú → salir; Derecha menú → carpetas → canales.",
+    "Grupos con previsualización y sin reproducción automática al cambiar.",
+    "Botones del reproductor: Buscar, Lista, Audio y Subtítulos activos.",
+    "Ficha de película, favoritos, reanudar y mejoras de estabilidad."
   ],
   "publishedAt": "2026-11-29"
 }
