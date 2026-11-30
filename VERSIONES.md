@@ -45,3 +45,4 @@
 | 1.8.49 | 101 | latest.apk | Publicada (latest) | Fix crash NVIDIA Shield: NPE en EpgData.current con canal nulo; guardas en OwlPanel y en EpgData (global) |
 | 1.8.60 | 112 | latest.apk | Publicada (latest) | Login Java con logo, navegación carpetas/menú, salir al final de Ajustes, caducidad Ilimitada, botones reproductor y estabilidad |
 | 1.8.61 | 113 | latest.apk | Publicada (latest) | Arranque logo+barra, login Java, caducidad Ilimitada, Salir final de Ajustes y navegación corregida |
+| 1.8.80 | 132 | latest.apk | Publicada (latest) | Fix ANR de audio al cambiar de canal, Play/Pausa limpio sin overlays, Izquierda en reproducción con foco, Favoritos: Derecha en Todos los canales, zapping estable |

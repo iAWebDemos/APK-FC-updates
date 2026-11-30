@@ -1,17 +1,15 @@
 {
-  "versionCode": 113,
-  "versionName": "1.8.61",
+  "versionCode": 132,
+  "versionName": "1.8.80",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Arranque con logo y barra de carga hasta que aparece el login.",
-    "Login en Java con logo, botón oscuro y versión de la app.",
-    "Caducidad: muestra «Ilimitada» cuando el proveedor no da fecha.",
-    "Salir al final de Ajustes, debajo de Sobre la app.",
-    "Navegación: Atrás guía → carpetas → menú → salir; Derecha menú → carpetas → canales.",
-    "Grupos con previsualización y sin reproducción automática al cambiar.",
-    "Botones del reproductor: Buscar, Lista, Audio y Subtítulos activos.",
-    "Ficha de película, favoritos, reanudar y mejoras de estabilidad."
+    "Corregido el bloqueo/cierre al cambiar de canal (audio de FireOS).",
+    "Play/Pausa limpio: solo pausa o reanuda, sin fila de botones ni info encima.",
+    "Izquierda en reproducción abre el panel con foco y se puede navegar.",
+    "Favoritos: Derecha en «Todos los canales» ya no vuelve a la carpeta de Favoritos.",
+    "Zapping estable con antirrebote y aviso automático si el hilo principal se bloquea.",
+    "Mantiene: arranque logo+barra, login con logo, caducidad Ilimitada, Salir al final de Ajustes y guía normal."
   ],
-  "publishedAt": "2026-11-29"
+  "publishedAt": "2026-11-30"
 }
