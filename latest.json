@@ -1,17 +1,16 @@
 {
-  "versionCode": 165,
-  "versionName": "1.8.113",
+  "versionCode": 168,
+  "versionName": "1.8.116",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
     "Versión de prueba previa a la beta 2.0.",
-    "Nuevo OSD al pulsar OK: tarjetas grandes, historial de canales y logos.",
-    "Zoom: Emisión original, Zoom, 16:9 y 4:3; el modo se mantiene al volver de la guía.",
-    "Buffer configurable para conexiones lentas: Automático / Estándar / Grande / Muy grande.",
-    "Sobre la app renovado: actualizaciones, condiciones, privacidad, cuenta, dispositivo y versión.",
-    "Actualizaciones automáticas ON/OFF: con ON avisa al iniciar con Instalar/Cancelar.",
-    "Historial de canales persistente y mini reenganchado al salir y volver.",
-    "Vuelta al directo al regresar de otra app."
+    "OSD final: iconos sin recuadros, Limpiar junto a Historial y degradado.",
+    "Historial de canales en el OSD, persistente entre reinicios.",
+    "4:3 se mantiene al volver de la guía.",
+    "El fondo de inicio/loading ya no tapa el vídeo al entrar en pantalla completa.",
+    "Mini reenganchado al salir y volver a la app.",
+    "Mantiene: buffer, Sobre la app, actualizaciones ON/OFF y vuelta al directo."
   ],
   "publishedAt": "2026-12-01"
 }
