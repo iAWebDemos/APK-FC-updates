@@ -1,15 +1,17 @@
 {
-  "versionCode": 132,
-  "versionName": "1.8.80",
+  "versionCode": 165,
+  "versionName": "1.8.113",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Corregido el bloqueo/cierre al cambiar de canal (audio de FireOS).",
-    "Play/Pausa limpio: solo pausa o reanuda, sin fila de botones ni info encima.",
-    "Izquierda en reproducción abre el panel con foco y se puede navegar.",
-    "Favoritos: Derecha en «Todos los canales» ya no vuelve a la carpeta de Favoritos.",
-    "Zapping estable con antirrebote y aviso automático si el hilo principal se bloquea.",
-    "Mantiene: arranque logo+barra, login con logo, caducidad Ilimitada, Salir al final de Ajustes y guía normal."
+    "Versión de prueba previa a la beta 2.0.",
+    "Nuevo OSD al pulsar OK: tarjetas grandes, historial de canales y logos.",
+    "Zoom: Emisión original, Zoom, 16:9 y 4:3; el modo se mantiene al volver de la guía.",
+    "Buffer configurable para conexiones lentas: Automático / Estándar / Grande / Muy grande.",
+    "Sobre la app renovado: actualizaciones, condiciones, privacidad, cuenta, dispositivo y versión.",
+    "Actualizaciones automáticas ON/OFF: con ON avisa al iniciar con Instalar/Cancelar.",
+    "Historial de canales persistente y mini reenganchado al salir y volver.",
+    "Vuelta al directo al regresar de otra app."
   ],
-  "publishedAt": "2026-11-30"
+  "publishedAt": "2026-12-01"
 }

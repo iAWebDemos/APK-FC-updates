@@ -46,3 +46,4 @@
 | 1.8.60 | 112 | latest.apk | Publicada (latest) | Login Java con logo, navegación carpetas/menú, salir al final de Ajustes, caducidad Ilimitada, botones reproductor y estabilidad |
 | 1.8.61 | 113 | latest.apk | Publicada (latest) | Arranque logo+barra, login Java, caducidad Ilimitada, Salir final de Ajustes y navegación corregida |
 | 1.8.80 | 132 | latest.apk | Publicada (latest) | Fix ANR de audio al cambiar de canal, Play/Pausa limpio sin overlays, Izquierda en reproducción con foco, Favoritos: Derecha en Todos los canales, zapping estable |
+| 1.8.113 | 165 | latest.apk | Publicada (pre-beta testers) | OSD nuevo, 4:3, buffer, Sobre la app, actualizaciones ON/OFF, historial persistente, mini reenganchado y vuelta al directo |
