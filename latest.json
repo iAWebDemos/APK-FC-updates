@@ -1,18 +1,15 @@
 {
-  "versionCode": 201,
-  "versionName": "2.0.0-beta1",
+  "versionCode": 208,
+  "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Beta 2.0.0 basada en la 1.8.148.",
-    "Reproducción 1080i corregida: AFR desactivado y buffer pequeño; M+ LaLiga# y M+ LaLiga 2 fluidos.",
-    "EPG de davidmuma restaurada (mapeo por epgId). La primera carga puede tardar ~1 min y luego queda guardada.",
-    "Foco de la guía: al volver de Ajustes, carpetas, Películas/Series o menús se mantiene el canal seleccionado.",
-    "OSD: sin recuadros, degradado, historial persistente, tira de info completa y Menú = solo info.",
-    "Reloj semitransparente en pantalla completa; tamaño de fuente Normal por defecto.",
-    "Carpeta de arranque Todos/Favoritos, icono de favoritos dinámico, Todos ordenado por carpetas y fecha completa.",
-    "Login: recordar contraseña cifrada, cerrar sesión/cambiar usuario, foco inicial y Atrás con diálogo nativo.",
-    "Vuelta al directo al volver de la TV/app y aviso de canal no disponible."
+    "Encuadre en todas las TVs: margen seguro automático en guía, pantalla completa, barras, ajustes y lista de canales. En la LG CX ya no se corta el contenido.",
+    "Reloj unificado: mismo tamaño, posición y opacidad en guía y pantalla completa; corregido el doble reloj.",
+    "Lista de canales con columnas proporcionales: la ficha de la derecha ya no se sale.",
+    "Logos más rápidos: más hilos, caché en memoria y disco, y hueco con la inicial al navegar rápido.",
+    "Con AFR desactivado ya no se cambia el modo de pantalla al entrar en un canal; se evitan los cortes de HDMI.",
+    "Logo de Cuatro visible completo."
   ],
   "publishedAt": "2026-12-08"
 }
