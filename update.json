@@ -1,16 +1,18 @@
 {
-  "versionCode": 168,
-  "versionName": "1.8.116",
+  "versionCode": 201,
+  "versionName": "2.0.0-beta1",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Versión de prueba previa a la beta 2.0.",
-    "OSD final: iconos sin recuadros, Limpiar junto a Historial y degradado.",
-    "Historial de canales en el OSD, persistente entre reinicios.",
-    "4:3 se mantiene al volver de la guía.",
-    "El fondo de inicio/loading ya no tapa el vídeo al entrar en pantalla completa.",
-    "Mini reenganchado al salir y volver a la app.",
-    "Mantiene: buffer, Sobre la app, actualizaciones ON/OFF y vuelta al directo."
+    "Beta 2.0.0 basada en la 1.8.148.",
+    "Reproducción 1080i corregida: AFR desactivado y buffer pequeño; M+ LaLiga# y M+ LaLiga 2 fluidos.",
+    "EPG de davidmuma restaurada (mapeo por epgId). La primera carga puede tardar ~1 min y luego queda guardada.",
+    "Foco de la guía: al volver de Ajustes, carpetas, Películas/Series o menús se mantiene el canal seleccionado.",
+    "OSD: sin recuadros, degradado, historial persistente, tira de info completa y Menú = solo info.",
+    "Reloj semitransparente en pantalla completa; tamaño de fuente Normal por defecto.",
+    "Carpeta de arranque Todos/Favoritos, icono de favoritos dinámico, Todos ordenado por carpetas y fecha completa.",
+    "Login: recordar contraseña cifrada, cerrar sesión/cambiar usuario, foco inicial y Atrás con diálogo nativo.",
+    "Vuelta al directo al volver de la TV/app y aviso de canal no disponible."
   ],
-  "publishedAt": "2026-12-01"
+  "publishedAt": "2026-12-08"
 }

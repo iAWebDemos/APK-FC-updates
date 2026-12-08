@@ -48,3 +48,4 @@
 | 1.8.80 | 132 | latest.apk | Publicada (latest) | Fix ANR de audio al cambiar de canal, Play/Pausa limpio sin overlays, Izquierda en reproducción con foco, Favoritos: Derecha en Todos los canales, zapping estable |
 | 1.8.113 | 165 | latest.apk | Publicada (pre-beta testers) | OSD nuevo, 4:3, buffer, Sobre la app, actualizaciones ON/OFF, historial persistente, mini reenganchado y vuelta al directo |
 | 1.8.116 | 168 | latest.apk | Publicada (pre-beta testers) | OSD sin recuadros, Limpiar junto a Historial, degradado, historial persistente, mini/fondo y 4:3 |
+| 2.0.0-beta1 | 201 | latest.apk | Publicada (beta testers 08/12/2026) | AFR off + buffer pequeño (1080i), EPG restaurada, foco, OSD, reloj, login, orden de Todos |
