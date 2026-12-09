@@ -51,3 +51,4 @@
 | 2.0.0-beta1 | 201 | latest.apk | Publicada (beta testers 08/12/2026) | AFR off + buffer pequeño (1080i), EPG restaurada, foco, OSD, reloj, login, orden de Todos |
 | 2.0.0-beta2 | 208 | latest.apk | Publicada (beta testers 08/12/2026) | Margen seguro/encuadre en todas las TVs, reloj unificado, lista de canales proporcional, logos con caché, corte de HDMI corregido con AFR off |
 | 2.0.0-beta2 | 209 | latest.apk | Publicada (beta testers 09/12/2026) | Pausa el audio al salir de la app o abrir el menú de Fire TV y lo reanuda en directo al volver |
+| 2.0.0-beta2 | 212 | latest.apk | Publicada (beta testers 09/12/2026) | Margen eliminado (pantalla completa), primer fotograma al expandir corregido, reintento si falla la fuente |
