@@ -1,15 +1,15 @@
 {
-  "versionCode": 208,
+  "versionCode": 209,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Encuadre en todas las TVs: margen seguro automático en guía, pantalla completa, barras, ajustes y lista de canales. En la LG CX ya no se corta el contenido.",
+    "Audio al salir: al abrir el menú de Fire TV o ir al Inicio se pausa el canal; al volver se reanuda en directo.",
+    "Encuadre en todas las TVs: margen seguro automático en guía, pantalla completa, barras, ajustes y lista de canales.",
     "Reloj unificado: mismo tamaño, posición y opacidad en guía y pantalla completa; corregido el doble reloj.",
     "Lista de canales con columnas proporcionales: la ficha de la derecha ya no se sale.",
     "Logos más rápidos: más hilos, caché en memoria y disco, y hueco con la inicial al navegar rápido.",
-    "Con AFR desactivado ya no se cambia el modo de pantalla al entrar en un canal; se evitan los cortes de HDMI.",
-    "Logo de Cuatro visible completo."
+    "Con AFR desactivado ya no se cambia el modo de pantalla al entrar en un canal; se evitan los cortes de HDMI."
   ],
-  "publishedAt": "2026-12-08"
+  "publishedAt": "2026-12-09"
 }
