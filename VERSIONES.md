@@ -58,3 +58,4 @@
 | 2.0.0-beta2 | 221 | latest.apk | Publicada (beta testers 10/12/2026) | Sin conexión en mini y full, logo Fénix; Atrás vuelve al menú de canales limpio; icono cuadrado |
 | 2.0.0-beta2 | 222 | latest.apk | Publicada (beta testers 10/12/2026) | Icono gris/plata sobre negro (sin rojo); resto igual que 221 |
 | 2.0.0-beta2 | 224 | latest.apk | Publicada (beta testers 10/12/2026) | Icono original en color recortado/ampliado a todo el hueco (sin franjas); sin conexión en mini y más rápido; Atrás al menú |
+| 2.0.0-beta2 | 226 | latest.apk | Publicada (beta testers 10/12/2026) | Elegir canal abre pantalla completa; sin conexión en ~5 s; sin mini congelado ni tira de info automática; Atrás al menú |
