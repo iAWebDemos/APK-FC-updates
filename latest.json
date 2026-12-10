@@ -1,14 +1,13 @@
 {
-  "versionCode": 215,
+  "versionCode": 221,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Icono del escritorio: Fénix cuadrado sobre fondo negro, ocupa todo el hueco y sin franjas grises ni degradado rojo.",
-    "Aviso de sin conexión: pantalla negra con el logo de la app y el texto 'Sin conexión'.",
-    "Reproductor estable: se mantiene el comportamiento de la 214.",
-    "Reloj apagado por defecto; se puede activar en Ajustes > Apariencia.",
-    "Pantalla completa en todos los dispositivos."
+    "Aviso de sin conexión: pantalla negra con logo Fénix y 'Sin conexión', en mini y pantalla completa.",
+    "Atrás desde el aviso vuelve al menú de canales limpio, sin fotograma congelado ni pantalla de inicio.",
+    "Icono cuadrado negro, sin franjas grises ni degradado rojo.",
+    "Reproductor estable (214); reloj apagado por defecto y pantalla completa."
   ],
   "publishedAt": "2026-12-10"
 }
