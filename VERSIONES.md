@@ -60,3 +60,4 @@
 | 2.0.0-beta2 | 224 | latest.apk | Publicada (beta testers 10/12/2026) | Icono original en color recortado/ampliado a todo el hueco (sin franjas); sin conexión en mini y más rápido; Atrás al menú |
 | 2.0.0-beta2 | 226 | latest.apk | Publicada (beta testers 10/12/2026) | Elegir canal abre pantalla completa; sin conexión en ~5 s; sin mini congelado ni tira de info automática; Atrás al menú |
 | 2.0.0-beta2 | 228 | latest.apk | Publicada (beta testers 10/12/2026) | Banner del launcher en negro (icono color), cartel sin conexión en capa superior, se oculta al entrar canal que funciona |
+| 2.0.0-beta2 | 229 | latest.apk | Publicada (beta testers 10/12/2026) | El cartel solo se retira con fotogramas reales (no primer fotograma congelado); resto 228 |

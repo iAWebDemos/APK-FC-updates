@@ -1,13 +1,13 @@
 {
-  "versionCode": 228,
+  "versionCode": 229,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Icono del lanzador: corregido el banner tv_banner.png que seguía en rojo con bandas; ahora logo original en color sobre negro.",
+    "Icono del lanzador: el banner tv_banner.png (rojo con bandas) sustituido por el logo original en color sobre negro.",
     "El cartel de sin conexión va en la capa superior: no se ve el mini ni el fotograma congelado por encima.",
-    "Al cambiar a un canal que funciona, el cartel desaparece al entrar el primer fotograma.",
-    "Atrás vuelve al menú; reseleccionar el mismo canal abre pantalla completa con el cartel si falla.",
+    "El cartel se retira solo cuando llegan fotogramas reales; un primer fotograma congelado no lo quita.",
+    "Al cambiar a un canal que funciona, el cartel desaparece.",
     "Reproductor estable (214); reloj apagado por defecto y pantalla completa."
   ],
   "publishedAt": "2026-12-10"
