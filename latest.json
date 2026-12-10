@@ -1,13 +1,14 @@
 {
-  "versionCode": 214,
+  "versionCode": 215,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Reproductor estable: revertidos los cambios de la 212/213 que provocaban pantallazos negros o bucles al cambiar de canal.",
+    "Icono del escritorio: Fénix cuadrado sobre fondo negro, ocupa todo el hueco y sin franjas grises ni degradado rojo.",
+    "Aviso de sin conexión: pantalla negra con el logo de la app y el texto 'Sin conexión'.",
+    "Reproductor estable: se mantiene el comportamiento de la 214.",
     "Reloj apagado por defecto; se puede activar en Ajustes > Apariencia.",
-    "Pantalla completa en todos los dispositivos, sin margen.",
-    "El audio se pausa al salir al menú de Fire TV y se reanuda en directo al volver."
+    "Pantalla completa en todos los dispositivos."
   ],
   "publishedAt": "2026-12-10"
 }
