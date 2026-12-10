@@ -1,14 +1,14 @@
 {
-  "versionCode": 212,
+  "versionCode": 213,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Margen eliminado: la app vuelve a ocupar toda la pantalla en todos los dispositivos. En la Samsung ya no aparece el borde negro.",
-    "Corregido el congelado al pasar de mini a pantalla completa: se fuerza un refresco de vídeo al expandir.",
+    "Reloj apagado por defecto; se puede activar en Ajustes > Apariencia.",
+    "Margen eliminado: la app ocupa toda la pantalla en todos los dispositivos.",
+    "Corregido el congelado al pasar de mini a pantalla completa.",
     "Si la fuente falla, el canal se reabre solo.",
-    "El audio se pausa al abrir el menú de Fire TV o ir al Inicio y se reanuda en directo al volver.",
-    "Reloj unificado, lista de canales proporcional y logos con caché."
+    "El audio se pausa al salir al menú de Fire TV y se reanuda en directo al volver."
   ],
-  "publishedAt": "2026-12-09"
+  "publishedAt": "2026-12-10"
 }
