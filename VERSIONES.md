@@ -62,3 +62,4 @@
 | 2.0.0-beta2 | 228 | latest.apk | Publicada (beta testers 10/12/2026) | Banner del launcher en negro (icono color), cartel sin conexión en capa superior, se oculta al entrar canal que funciona |
 | 2.0.0-beta2 | 229 | latest.apk | Publicada (beta testers 10/12/2026) | El cartel solo se retira con fotogramas reales (no primer fotograma congelado); resto 228 |
 | 2.0.0-beta2 | 230 | latest.apk | Publicada (beta testers 10/12/2026) | Todos los recursos del icono (adaptativo/banner) en color/negro; zapping oculta el cartel y solo aparece si el canal falla |
+| 2.0.0-beta2 | 231 | latest.apk | Publicada (beta testers 10/12/2026) | Sin aviso de actualización en login; botón central vuelve a la barra/historial; resto 230 |

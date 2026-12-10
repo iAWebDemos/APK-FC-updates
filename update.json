@@ -1,13 +1,13 @@
 {
-  "versionCode": 230,
+  "versionCode": 231,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Icono del launcher: corregidos todos los recursos (ic_launcher, adaptativo con fondo negro, foreground y banner); antes el launcher usaba el adaptativo/banner rojos.",
-    "Zapping sin cartel pegado: al elegir canal se oculta el cartel anterior; si el canal funciona se ve la reproducción.",
-    "El cartel de sin conexión solo aparece si el canal falla y va en la capa superior.",
-    "Atrás vuelve al menú; reseleccionar el mismo canal abre pantalla completa.",
+    "El aviso de actualización ya no sale en la pantalla de login; no bloquea el inicio de sesión.",
+    "Botón central: vuelve la barra con el historial de últimos canales; la fila de 9 iconos ya no se mezcla.",
+    "Icono del launcher: todos los recursos (ic_launcher, adaptativo fondo negro, foreground y banner) en color/negro.",
+    "Zapping: al elegir canal se oculta el cartel anterior; solo aparece si el canal falla.",
     "Reproductor estable (214); reloj apagado por defecto y pantalla completa."
   ],
   "publishedAt": "2026-12-10"
