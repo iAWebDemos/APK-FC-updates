@@ -1,13 +1,12 @@
 {
-  "versionCode": 213,
+  "versionCode": 214,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
+    "Reproductor estable: revertidos los cambios de la 212/213 que provocaban pantallazos negros o bucles al cambiar de canal.",
     "Reloj apagado por defecto; se puede activar en Ajustes > Apariencia.",
-    "Margen eliminado: la app ocupa toda la pantalla en todos los dispositivos.",
-    "Corregido el congelado al pasar de mini a pantalla completa.",
-    "Si la fuente falla, el canal se reabre solo.",
+    "Pantalla completa en todos los dispositivos, sin margen.",
     "El audio se pausa al salir al menú de Fire TV y se reanuda en directo al volver."
   ],
   "publishedAt": "2026-12-10"

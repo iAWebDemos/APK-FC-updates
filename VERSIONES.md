@@ -53,3 +53,4 @@
 | 2.0.0-beta2 | 209 | latest.apk | Publicada (beta testers 09/12/2026) | Pausa el audio al salir de la app o abrir el menú de Fire TV y lo reanuda en directo al volver |
 | 2.0.0-beta2 | 212 | latest.apk | Publicada (beta testers 09/12/2026) | Margen eliminado (pantalla completa), primer fotograma al expandir corregido, reintento si falla la fuente |
 | 2.0.0-beta2 | 213 | latest.apk | Publicada (beta testers 10/12/2026) | Reloj apagado por defecto (activable en Apariencia) |
+| 2.0.0-beta2 | 214 | latest.apk | Publicada (beta testers 10/12/2026) | Revertidos los cambios de reproductor de 212/213 (bucles/pantallazos); estable como 201 + reloj off + pantalla completa + audio al salir |
