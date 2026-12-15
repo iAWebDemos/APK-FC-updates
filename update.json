@@ -1,14 +1,18 @@
 {
-  "versionCode": 231,
+  "versionCode": 269,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "El aviso de actualización ya no sale en la pantalla de login; no bloquea el inicio de sesión.",
-    "Botón central: vuelve la barra con el historial de últimos canales; la fila de 9 iconos ya no se mezcla.",
-    "Icono del launcher: todos los recursos (ic_launcher, adaptativo fondo negro, foreground y banner) en color/negro.",
-    "Zapping: al elegir canal se oculta el cartel anterior; solo aparece si el canal falla.",
-    "Reproductor estable (214); reloj apagado por defecto y pantalla completa."
+    "Cartel de Sin conexión desactivado temporalmente.",
+    "Grupos de canales: se ocultan los grupos vacíos; Favoritos siempre visible.",
+    "Grupos: vuelta del último al primero y del primero al último.",
+    "Guía: Arriba en el primer canal lleva a la barra superior (lupa y actualizar).",
+    "Ajuste de arranque (último canal / guía / favoritos) se aplica siempre, aunque los canales tarden en cargar.",
+    "Series: al salir vuelve al menú sin abrir la TV; si no hay series, pantalla vacía.",
+    "Películas: botones revisados (solo el de favoritos añade/quita).",
+    "Audio: el diálogo muestra todas las pistas detectadas.",
+    "Historial con foco y zapping guardado; icono Fénix estable en color sobre negro."
   ],
-  "publishedAt": "2026-12-10"
+  "publishedAt": "2026-12-15"
 }
