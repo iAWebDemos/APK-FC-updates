@@ -64,3 +64,4 @@
 | 2.0.0-beta2 | 230 | latest.apk | Publicada (beta testers 10/12/2026) | Todos los recursos del icono (adaptativo/banner) en color/negro; zapping oculta el cartel y solo aparece si el canal falla |
 | 2.0.0-beta2 | 231 | latest.apk | Publicada (beta testers 10/12/2026) | Sin aviso de actualización en login; botón central vuelve a la barra/historial; resto 230 |
 | 2.0.0-beta2 | 269 | latest.apk | Publicada (beta testers 15/12/2026) | Sin cartel de sin conexión temporalmente; grupos vacíos ocultos (Favoritos siempre); vuelta entre grupos; foco en barra superior de la guía; ajuste de arranque siempre aplicado; series vuelve al menú; audio lista todas las pistas; icono estable |
+| 2.0.0-beta2 | 270 | latest.apk | Publicada (beta testers 15/12/2026) | URGENTE: fin del reintento infinito de Series/Películas con 0 resultados (evita saturar/bloquear la IP del proveedor); resto 269 |
