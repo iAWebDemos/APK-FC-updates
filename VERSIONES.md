@@ -69,3 +69,4 @@
 | 2.0.0-beta2 | 278 | latest.apk | Publicada (beta testers 16/12/2026) | Menú izquierda: OK en canal cambia canal, cierra menú y saca tira de info como zapping; OK en info de programa no hace nada; refresco real del catálogo de Películas |
 | 2.0.0-beta2 | 279 | latest.apk | Publicada (beta testers 16/12/2026) | Películas/Series ordenadas por año (más recientes primero); Actualizar lista y Recargar canales descargan canales/EPG y reconstruyen la guía |
 | 2.0.0-beta2 | 283 | latest.apk | Publicada (beta testers 16/12/2026) | Películas/Series ordenadas por fecha de adición (added/last_modified, no año); Actualizar lista y Recargar canales recargan canales+EPG+películas+series+sesión/caducidad |
+| 2.0.0-beta2 | 289 | latest.apk | Publicada (beta testers 16/12/2026) | Carga FHD optimizada: reutiliza ExoPlayer al cambiar de canal y prefiere MPEG-TS del proveedor si está disponible |

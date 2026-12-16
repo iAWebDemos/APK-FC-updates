@@ -1,9 +1,11 @@
 {
-  "versionCode": 283,
+  "versionCode": 289,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
+    "Canales FHD más rápidos al cambiar desde mini/zapping: se reutiliza el mismo reproductor ExoPlayer en vez de recrearlo en cada cambio y se usa MPEG-TS (.ts) del proveedor cuando está disponible.",
+    "Se mantiene lo de la 283: Películas/Series ordenadas por fecha de adición del proveedor; Actualizar lista / Recargar canales recarga canales, EPG, películas, series y caducidad de la sesión.",
     "Películas y Series ordenadas por fecha de adición del proveedor (las más recientes primero), no por año.",
     "Actualizar lista / Recargar canales recarga todo con la app abierta: canales, EPG, películas, series y caducidad de la sesión; reconstruye la guía o la pantalla visible.",
     "Se mantiene lo de la 278: menú izquierdo OK cambia de canal y saca la tira de info; OK en información de programa no hace nada.",
