@@ -1,9 +1,14 @@
 {
-  "versionCode": 270,
+  "versionCode": 275,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
+    "Películas/Series: al entrar se para el directo que sonaba detrás y Atrás vuelve directo al menú.",
+    "Películas: ya no sale el fondo de la app al entrar; catálogo recargado al entrar en la app y en Películas.",
+    "Series: misma ficha y botones que Películas; sin series se queda vacía sin salir a la TV.",
+    "Arranque: se aplica siempre el ajuste de Ajustes (último canal / guía / favoritos) también al volver desde Inicio.",
+    "Menú de la izquierda: pulsar un canal actualiza la columna central; pulsar la información del programa no hace nada.",
     "URGENTE: corregido el reintento infinito de Series/Películas cuando el proveedor devuelve 0; ya no satura ni bloquea la IP del host.",
     "Cartel de Sin conexión desactivado temporalmente.",
     "Grupos de canales: se ocultan los grupos vacíos; Favoritos siempre visible.",
@@ -15,5 +20,5 @@
     "Audio: el diálogo muestra todas las pistas detectadas.",
     "Historial con foco y zapping guardado; icono Fénix estable en color sobre negro."
   ],
-  "publishedAt": "2026-12-15"
+  "publishedAt": "2026-12-16"
 }
