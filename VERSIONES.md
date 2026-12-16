@@ -70,3 +70,4 @@
 | 2.0.0-beta2 | 279 | latest.apk | Publicada (beta testers 16/12/2026) | Películas/Series ordenadas por año (más recientes primero); Actualizar lista y Recargar canales descargan canales/EPG y reconstruyen la guía |
 | 2.0.0-beta2 | 283 | latest.apk | Publicada (beta testers 16/12/2026) | Películas/Series ordenadas por fecha de adición (added/last_modified, no año); Actualizar lista y Recargar canales recargan canales+EPG+películas+series+sesión/caducidad |
 | 2.0.0-beta2 | 289 | latest.apk | Publicada (beta testers 16/12/2026) | Carga FHD optimizada: reutiliza ExoPlayer al cambiar de canal y prefiere MPEG-TS del proveedor si está disponible |
+| 2.0.0-beta2 | 291 | latest.apk | Publicada (beta testers 16/12/2026) | Corregido bloqueo/negro de la 289 al cambiar canal/grupo (liberación segura del reproductor); se mantiene optimización FHD con ExoPlayer reutilizado y MPEG-TS |
