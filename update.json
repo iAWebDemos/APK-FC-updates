@@ -1,9 +1,12 @@
 {
-  "versionCode": 278,
+  "versionCode": 279,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
+    "Películas y Series ordenadas por año, las más recientes primero.",
+    "Actualizar lista (barra de la guía) y Recargar canales (Ajustes) descargan de nuevo canales/EPG y reconstruyen la guía.",
+    "Se mantiene lo de la 278: menú izquierdo OK cambia de canal y saca la tira de info; OK en info de programa no hace nada.",
     "Menú izquierda: OK en un canal cambia a ese canal, cierra el menú y muestra la tira de info como zapping; OK en información de programa no hace nada.",
     "Películas: recarga real del catálogo al entrar en la app y al entrar en Películas.",
     "Se mantiene lo de la 275: directo parado al entrar en Películas/Series, Atrás directo al menú, Series con ficha como Películas, arranque según ajustes.",

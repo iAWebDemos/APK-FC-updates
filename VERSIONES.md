@@ -67,3 +67,4 @@
 | 2.0.0-beta2 | 270 | latest.apk | Publicada (beta testers 15/12/2026) | URGENTE: fin del reintento infinito de Series/Películas con 0 resultados (evita saturar/bloquear la IP del proveedor); resto 269 |
 | 2.0.0-beta2 | 275 | latest.apk | Publicada (beta testers 16/12/2026) | Películas/Series paran directo al entrar, sin fondo app, Atrás directo al menú, catálogo recargado, Series con ficha/botones como Películas, arranque siempre según ajustes, panel izquierdo interactivo (OK en programa no hace nada) |
 | 2.0.0-beta2 | 278 | latest.apk | Publicada (beta testers 16/12/2026) | Menú izquierda: OK en canal cambia canal, cierra menú y saca tira de info como zapping; OK en info de programa no hace nada; refresco real del catálogo de Películas |
+| 2.0.0-beta2 | 279 | latest.apk | Publicada (beta testers 16/12/2026) | Películas/Series ordenadas por año (más recientes primero); Actualizar lista y Recargar canales descargan canales/EPG y reconstruyen la guía |
