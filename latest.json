@@ -1,16 +1,20 @@
 {
-  "versionCode": 295,
+  "versionCode": 315,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "CORREGIDO controles al reproducir Películas/Series: pulsando OK sale la barra de controles y pulsando Abajo la fila de opciones, ya visibles por encima del vídeo. Audio y Subtítulos abren sus listas de pistas y aplican la selección (Audio verifica la pista activa; Subtítulos muestra las pistas disponibles).",
-    "Auto Frame Rate desactivado temporalmente en esta beta para todos los dispositivos mientras se revisa la compatibilidad; queda bloqueado aunque se hubiera activado antes.",
-    "Se mantiene lo de la 293: navegación fluida de Películas/Series sin redibujar las 301 tarjetas en cada pulsación ni perder la selección al refrescar; carátulas sin cargas duplicadas.",
-    "Se mantiene lo de la 293: Buscar en todos los canales; con teclado del Fire TV, Atrás oculta el teclado y pasa el foco a los resultados; OK abre el canal elegido.",
-    "Se mantiene lo de la 293: selección de audio revisada (bloqueo de pistas no soportadas, comprobación de la pista activa y preferencia al cambiar de canal).",
-    "Se mantiene la optimización FHD con el mismo ExoPlayer y MPEG-TS cuando está disponible, el orden por fecha de adición, Series con ficha, recarga completa y el arreglo del reintento infinito.",
-    "Cartel de Sin conexión desactivado temporalmente."
+    "Series completo: ficha principal con año, nota, géneros, reparto, sinopsis, nº de temporadas y episodios; al abrir una serie se muestra la ficha de temporadas/episodios con fotograma, título, duración, sinopsis, visto y progreso. Selector de temporada con Izquierda/Derecha y reproducción a pantalla completa con el OSD de Películas.",
+    "Siguiente episodio: al terminar uno se marca como visto y se reproduce el siguiente tras 5 s (Atrás cancela); al terminar la serie vuelve a los episodios.",
+    "Películas vistas: marca automática al 90 %/final y botón manual Marcar vista / Quitar vista en la ficha, con marca ✓ en la carátula.",
+    "Progreso y reanudación: guarda la posición de cada película y episodio aunque se vean canales u otro contenido; al volver retoma donde ibas con Continuar mm:ss. Recuerda última película, serie, temporada y episodio.",
+    "Buscador en Películas y Series: botón Buscar arriba a la derecha, accesible pulsando Arriba en el mando y OK; también Menú/Buscar. Busca por título y año sin distinguir mayúsculas ni tildes y abre la ficha de la película o los episodios de la serie.",
+    "Carga más rápida de Películas y Series: caché de catálogo y ventana de tarjetas, refresco en segundo plano cada 5 min y caché de temporadas/episodios. El arranque del primer canal/mini ya no compite con la descarga de Películas.",
+    "Directo: se prioriza MPEG-TS (.ts) con respaldo HLS, mini/zapping más rápido; panel izquierdo abre en el canal actual sin parpadeo y se autocierra a los 60 s.",
+    "Mando: OK con la tira de información visible oculta la tira y abre la barra/menú en la misma pulsación.",
+    "Carpetas/grupos de canales restaurados en la guía; se muestran todas las categorías con canales.",
+    "Refresco completo de lista (canales, EPG, Películas, Series y caducidad) actualizado y probado con lista nueva (5322 películas).",
+    "Auto Frame Rate sigue desactivado temporalmente y el cartel de Sin conexión sigue fuera de esta beta."
   ],
   "publishedAt": "2026-12-18"
 }

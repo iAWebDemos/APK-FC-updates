@@ -73,3 +73,4 @@
 | 2.0.0-beta2 | 291 | latest.apk | Publicada (beta testers 16/12/2026) | Corregido bloqueo/negro de la 289 al cambiar canal/grupo (liberación segura del reproductor); se mantiene optimización FHD con ExoPlayer reutilizado y MPEG-TS |
 | 2.0.0-beta2 | 293 | latest.apk | Publicada (beta testers 18/12/2026) | Corregida fluidez Películas/Series, búsqueda y selección de audio |
 | 2.0.0-beta2 | 295 | latest.apk | Publicada (beta testers 18/12/2026) | Controles de reproducción VOD y AFR desactivado temporalmente |
+| 2.0.0-beta2 | 315 | latest.apk | Publicada (beta testers 18/12/2026) | Series con temporadas/episodios y auto-siguiente, Películas vistas, progreso/reanudación, buscador en Películas/Series, caché y carga rápida, OK tira→barra, carpetas restauradas y refresco de lista |
