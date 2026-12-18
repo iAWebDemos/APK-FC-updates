@@ -1,16 +1,16 @@
 {
-  "versionCode": 293,
+  "versionCode": 295,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "CORREGIDO Películas/Series: navegación fluida de nuevo; ya no se redibujan las 301 tarjetas en cada pulsación ni se reconstruye la lista o se pierde la película seleccionada al refrescar el catálogo. Las carátulas ya no lanzan cargas duplicadas.",
-    "CORREGIDO Buscar: busca en todos los canales, no solo en la carpeta actual. Con el teclado del Fire TV, Atrás oculta el teclado y pasa el foco a los resultados; OK abre el canal elegido.",
-    "Audio: revisada la selección de pistas en el reproductor; se bloquean las pistas no soportadas, se comprueba la pista realmente activa y se mantiene la preferencia al cambiar de canal.",
-    "Se mantiene la optimización FHD: mismo reproductor ExoPlayer entre cambios de canal y MPEG-TS (.ts) cuando está disponible.",
-    "Se mantiene: Películas/Series ordenadas por fecha de adición del proveedor; Recargar canales recarga canales, EPG, películas, series y caducidad; Series con ficha y botones como Películas.",
-    "Se mantiene el arreglo del reintento infinito cuando el proveedor devuelve 0 series o películas.",
-    "Cartel de Sin conexión desactivado temporalmente; pendiente de revisar los controles de reproducción."
+    "CORREGIDO controles al reproducir Películas/Series: pulsando OK sale la barra de controles y pulsando Abajo la fila de opciones, ya visibles por encima del vídeo. Audio y Subtítulos abren sus listas de pistas y aplican la selección (Audio verifica la pista activa; Subtítulos muestra las pistas disponibles).",
+    "Auto Frame Rate desactivado temporalmente en esta beta para todos los dispositivos mientras se revisa la compatibilidad; queda bloqueado aunque se hubiera activado antes.",
+    "Se mantiene lo de la 293: navegación fluida de Películas/Series sin redibujar las 301 tarjetas en cada pulsación ni perder la selección al refrescar; carátulas sin cargas duplicadas.",
+    "Se mantiene lo de la 293: Buscar en todos los canales; con teclado del Fire TV, Atrás oculta el teclado y pasa el foco a los resultados; OK abre el canal elegido.",
+    "Se mantiene lo de la 293: selección de audio revisada (bloqueo de pistas no soportadas, comprobación de la pista activa y preferencia al cambiar de canal).",
+    "Se mantiene la optimización FHD con el mismo ExoPlayer y MPEG-TS cuando está disponible, el orden por fecha de adición, Series con ficha, recarga completa y el arreglo del reintento infinito.",
+    "Cartel de Sin conexión desactivado temporalmente."
   ],
   "publishedAt": "2026-12-18"
 }
