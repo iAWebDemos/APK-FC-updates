@@ -74,3 +74,4 @@
 | 2.0.0-beta2 | 293 | latest.apk | Publicada (beta testers 18/12/2026) | Corregida fluidez Películas/Series, búsqueda y selección de audio |
 | 2.0.0-beta2 | 295 | latest.apk | Publicada (beta testers 18/12/2026) | Controles de reproducción VOD y AFR desactivado temporalmente |
 | 2.0.0-beta2 | 315 | latest.apk | Publicada (beta testers 18/12/2026) | Series con temporadas/episodios y auto-siguiente, Películas vistas, progreso/reanudación, buscador en Películas/Series, caché y carga rápida, OK tira→barra, carpetas restauradas y refresco de lista |
+| 2.0.0-beta2 | 323 | latest.apk | Publicada (beta testers 19/12/2026) | Build pre-beta para testers: panel izquierdo (columnas, foco, logos, EPG), series/vistos/buscador/caché y refresco de lista |

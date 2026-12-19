@@ -1,20 +1,21 @@
 {
-  "versionCode": 315,
+  "versionCode": 323,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
+    "Panel izquierdo de canales corregido: columnas proporcionadas como el menú normal (carpetas y canales sin estirarse a pantalla completa), foco estable sin parpadeo al navegar, salto circular del primer al último canal y viceversa, y OK en carpetas selecciona el grupo y vuelve a canales.",
+    "Logos del panel izquierdo: caché de disco compartida con la guía/mini, marcador estable mientras carga y reintento de los logos visibles; también al previsualizar carpetas.",
+    "EPG del panel izquierdo fluida: programas y ficha se actualizan al instante y sin saltos al cambiar de canal.",
     "Series completo: ficha principal con año, nota, géneros, reparto, sinopsis, nº de temporadas y episodios; al abrir una serie se muestra la ficha de temporadas/episodios con fotograma, título, duración, sinopsis, visto y progreso. Selector de temporada con Izquierda/Derecha y reproducción a pantalla completa con el OSD de Películas.",
     "Siguiente episodio: al terminar uno se marca como visto y se reproduce el siguiente tras 5 s (Atrás cancela); al terminar la serie vuelve a los episodios.",
     "Películas vistas: marca automática al 90 %/final y botón manual Marcar vista / Quitar vista en la ficha, con marca ✓ en la carátula.",
     "Progreso y reanudación: guarda la posición de cada película y episodio aunque se vean canales u otro contenido; al volver retoma donde ibas con Continuar mm:ss. Recuerda última película, serie, temporada y episodio.",
     "Buscador en Películas y Series: botón Buscar arriba a la derecha, accesible pulsando Arriba en el mando y OK; también Menú/Buscar. Busca por título y año sin distinguir mayúsculas ni tildes y abre la ficha de la película o los episodios de la serie.",
     "Carga más rápida de Películas y Series: caché de catálogo y ventana de tarjetas, refresco en segundo plano cada 5 min y caché de temporadas/episodios. El arranque del primer canal/mini ya no compite con la descarga de Películas.",
-    "Directo: se prioriza MPEG-TS (.ts) con respaldo HLS, mini/zapping más rápido; panel izquierdo abre en el canal actual sin parpadeo y se autocierra a los 60 s.",
-    "Mando: OK con la tira de información visible oculta la tira y abre la barra/menú en la misma pulsación.",
-    "Carpetas/grupos de canales restaurados en la guía; se muestran todas las categorías con canales.",
-    "Refresco completo de lista (canales, EPG, Películas, Series y caducidad) actualizado y probado con lista nueva (5322 películas).",
-    "Auto Frame Rate sigue desactivado temporalmente y el cartel de Sin conexión sigue fuera de esta beta."
+    "Directo: se prioriza MPEG-TS (.ts) con respaldo HLS, mini/zapping más rápido; OK con la tira de información visible oculta la tira y abre la barra/menú en la misma pulsación.",
+    "Carpetas/grupos de canales restaurados en la guía y refresco completo de lista (canales, EPG, Películas, Series y caducidad) probado con lista nueva (5322 películas).",
+    "Auto Frame Rate sigue desactivado temporalmente y el cartel de Sin conexión sigue fuera de esta build."
   ],
-  "publishedAt": "2026-12-18"
+  "publishedAt": "2026-12-19"
 }
