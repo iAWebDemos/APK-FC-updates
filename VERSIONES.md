@@ -75,3 +75,4 @@
 | 2.0.0-beta2 | 295 | latest.apk | Publicada (beta testers 18/12/2026) | Controles de reproducción VOD y AFR desactivado temporalmente |
 | 2.0.0-beta2 | 315 | latest.apk | Publicada (beta testers 18/12/2026) | Series con temporadas/episodios y auto-siguiente, Películas vistas, progreso/reanudación, buscador en Películas/Series, caché y carga rápida, OK tira→barra, carpetas restauradas y refresco de lista |
 | 2.0.0-beta2 | 323 | latest.apk | Publicada (beta testers 19/12/2026) | Build pre-beta para testers: panel izquierdo (columnas, foco, logos, EPG), series/vistos/buscador/caché y refresco de lista |
+| 2.0.0-beta2 | 324 | latest.apk | Publicada (beta testers 19/12/2026) | Diálogo de Novedades con fuente algo menor y más ancho para ver todo sin desplazarse; changelog completo con próximos cambios |

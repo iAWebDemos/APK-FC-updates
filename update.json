@@ -1,5 +1,5 @@
 {
-  "versionCode": 323,
+  "versionCode": 324,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
@@ -15,7 +15,9 @@
     "Carga más rápida de Películas y Series: caché de catálogo y ventana de tarjetas, refresco en segundo plano cada 5 min y caché de temporadas/episodios. El arranque del primer canal/mini ya no compite con la descarga de Películas.",
     "Directo: se prioriza MPEG-TS (.ts) con respaldo HLS, mini/zapping más rápido; OK con la tira de información visible oculta la tira y abre la barra/menú en la misma pulsación.",
     "Carpetas/grupos de canales restaurados en la guía y refresco completo de lista (canales, EPG, Películas, Series y caducidad) probado con lista nueva (5322 películas).",
-    "Auto Frame Rate sigue desactivado temporalmente y el cartel de Sin conexión sigue fuera de esta build."
+    "Auto Frame Rate sigue desactivado temporalmente y el cartel de Sin conexión sigue fuera de esta build.",
+    "Próximamente: AFR reactivado y probado por dispositivo, cartel grande de lista caducada, aviso de Sin conexión fiable y Rewind/FF + Directo.",
+    "Próximamente: icono del launcher de Amazon, audio multpista, control parental, nuevo fondo/UI y actualizaciones más ligeras desde alojamiento propio."
   ],
   "publishedAt": "2026-12-19"
 }
