@@ -1,27 +1,14 @@
 {
-  "versionCode": 326,
+  "versionCode": 327,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Ajustes rediseñados a pantalla completa: fondo OLED negro puro, tarjetas oscuras, usuario y caducidad visibles y Salir de la app con confirmación; Atrás vuelve al directo con la tira del canal o a los controles de Películas/Series.",
-    "DAZN LaLiga OG corregido: al cambiar entre canales 25i/25p y 50p se recrea el decodificador de vídeo para evitar saltos, congelaciones y errores de decodificación.",
-    "Películas y Series con columna fija de carpetas al estilo de la guía: Favoritos primero, Todas y carpetas reales del proveedor (ocultando las vacías); filtrado local manteniendo el orden por fecha de añadido y la carpeta seleccionada.",
-    "Navegación de Películas/Series: foco inicial en Todas, Arriba/Abajo cambia de carpeta, Derecha/OK entra al listado, Izquierda/Derecha recorre películas o series, Abajo no mueve el listado, Atrás vuelve a las carpetas y Buscar se limita a la carpeta activa.",
-    "Corregido el scroll de las carátulas para alinear el título enfocado sin dejar asomar la carátula anterior; Series carga automáticamente al entrar.",
-    "Soporte táctil para tablets: menú principal, carpetas, tarjetas de Películas/Series, Ajustes, guía, barra de reproducción y controles VOD.",
-    "Login: corregido el manejo de las teclas Atrás/Anterior/Siguiente/Intro para que el teclado no envíe intentos de inicio de sesión al navegar.",
-    "Panel izquierdo de canales: columnas proporcionadas como el menú normal, foco estable sin parpadeo al navegar, salto circular del primer al último canal y viceversa, y OK en carpetas selecciona el grupo y vuelve a canales.",
-    "Logos y EPG del panel izquierdo: caché de disco compartida con la guía/mini, marcador estable mientras carga, reintento de logos visibles y EPG fluida sin saltos.",
-    "Series completo: ficha con año, nota, géneros, reparto, sinopsis, nº de temporadas y episodios; lista de episodios con fotograma, duración, sinopsis, visto y progreso; selector de temporada con Izquierda/Derecha y reproducción a pantalla completa.",
-    "Siguiente episodio: al terminar uno se marca como visto y se reproduce el siguiente tras 5 s (Atrás cancela); al terminar la serie vuelve a los episodios.",
-    "Películas vistas y progreso: marca automática al 90 %/final y botón manual Marcar vista / Quitar vista; guarda posición por película y episodio y retoma con Continuar mm:ss. Recuerda última película, serie, temporada y episodio.",
-    "Buscador en Películas y Series: botón Buscar arriba a la derecha, accesible con Arriba + OK o Menú/Buscar; busca por título y año sin distinguir mayúsculas ni tildes y abre ficha o episodios.",
-    "Carga rápida de Películas/Series: caché de catálogo y ventana de tarjetas, refresco en segundo plano cada 5 min y caché de temporadas/episodios.",
-    "Directo: se prioriza MPEG-TS (.ts) con respaldo HLS, mini/zapping más rápido; OK con la tira de información visible oculta la tira y abre la barra/menú en la misma pulsación. Carpetas/grupos de canales restaurados y refresco completo de lista.",
-    "Auto Frame Rate sigue desactivado temporalmente y el cartel de Sin conexión sigue fuera de esta build.",
-    "Próximamente: AFR reactivado y probado por dispositivo, cartel grande de lista caducada, aviso de Sin conexión fiable y Rewind/FF + Directo.",
-    "Próximamente: icono del launcher de Amazon, control parental, nuevo fondo/UI y actualizaciones más ligeras desde alojamiento propio."
+    "Películas/Series: menú horizontal de carpetas, cuadrícula vertical con navegación libre y carga más rápida al desplazar.",
+    "Táctil: menú, carpetas, cuadrícula, Ajustes, guía, barra y controles VOD.",
+    "Login: corregido el manejo de Atrás/Anterior/Intro para que no envíen el formulario.",
+    "TMDB: logos de títulos, reparto con foto/personaje y clasificación por edad; carga con caché y sin parpadeo.",
+    "Próximamente: AFR, aviso de Sin conexión, Rewind/FF + Directo, icono del launcher de Amazon, control parental y nuevo alojamiento de actualizaciones."
   ],
-  "publishedAt": "2026-12-20"
+  "publishedAt": "2026-12-21"
 }

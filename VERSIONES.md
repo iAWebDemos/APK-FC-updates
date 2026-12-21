@@ -77,3 +77,4 @@
 | 2.0.0-beta2 | 323 | latest.apk | Publicada (beta testers 19/12/2026) | Build pre-beta para testers: panel izquierdo (columnas, foco, logos, EPG), series/vistos/buscador/caché y refresco de lista |
 | 2.0.0-beta2 | 324 | latest.apk | Publicada (beta testers 19/12/2026) | Diálogo de Novedades con fuente algo menor y más ancho para ver todo sin desplazarse; changelog completo con próximos cambios |
 | 2.0.0-beta2 | 326 | latest.apk | Publicada (beta testers 20/12/2026) | Ajustes OLED, carpetas Películas/Series, navegación/táctil y fix DAZN/login |
+| 2.0.0-beta2 | 327 | latest.apk | Publicada (beta testers 21/12/2026) | Películas/Series en cuadrícula con carpetas horizontales, TMDB, táctil y login |
