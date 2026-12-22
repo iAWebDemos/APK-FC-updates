@@ -80,3 +80,4 @@
 | 2.0.0-beta2 | 327 | latest.apk | Publicada (beta testers 21/12/2026) | Películas/Series en cuadrícula con carpetas horizontales, TMDB, táctil y login |
 | 2.0.0-beta2 | 328 | latest.apk | Publicada (beta testers 21/12/2026) | Búsqueda compacta en tarjetas, tráiler y botones estilo Ajustes |
 | 2.0.0-beta2 | 338 | latest.apk | Publicada (beta testers 22/12/2026) | Estilo Ajustes al 90% y arreglos funcionales |
+| 2.0.0-beta2 | 339 | latest.apk | Publicada (beta testers 22/12/2026) | Tráilers dentro de la app |

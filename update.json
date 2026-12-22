@@ -1,14 +1,10 @@
 {
-  "versionCode": 338,
+  "versionCode": 339,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Tráilers: se encuentran más tráilers y se abre YouTube directamente, sin selector. (Temporal)",
-    "Nuevo aspecto visual en toda la app al 90%: Películas/Series, buscador, fichas, episodios, controles de reproducción, guía, menú/panel de canales, información del canal, login, avisos y diálogos.",
-    "Limpiar historial borra el historial real y mantiene la tira abierta con el canal actual.",
-    "Series: episodios y temporadas se marcan como vistos; al terminar el último episodio de una temporada, se marca la temporada.",
-    "Información del canal: una sola tarjeta de tamaño fijo y con el logo más grande."
+    "Tráilers: ahora se reproducen dentro de la app, sin abrir YouTube ni el navegador."
   ],
   "publishedAt": "2026-12-22"
 }
