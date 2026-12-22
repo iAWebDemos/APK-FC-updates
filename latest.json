@@ -1,10 +1,11 @@
 {
-  "versionCode": 339,
+  "versionCode": 341,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Tráilers: ahora se reproducen dentro de la app, sin abrir YouTube ni el navegador."
+    "Tráilers: ahora se reproducen dentro de la app, sin abrir YouTube ni el navegador.",
+    "Cambiado menú en reproducción."
   ],
   "publishedAt": "2026-12-22"
 }
