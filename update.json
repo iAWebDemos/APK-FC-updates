@@ -1,13 +1,12 @@
 {
-  "versionCode": 366,
+  "versionCode": 369,
   "versionName": "2.0.0-beta2",
   "url": "https://raw.githubusercontent.com/iAWebDemos/APK-FC-updates/main/latest.apk",
   "package": "com.owltv.app",
   "notes": [
-    "Nueva sección Plex(Beta): conecta tu cuenta Plex y accede a tus bibliotecas de películas y series, con inicio, fichas, reparto, episodios, reproducción directa y progreso/vistos sincronizados.",
-    "Películas y Series con nuevo estilo: columna izquierda de categorías, inicio con novedades, favoritos y seguir viendo, fichas con tarjetas de actores y botón Volver visible.",
-    "Búsqueda de películas y series con fondo negro más limpio.",
-    "Se mantiene todo lo anterior: guía, canales, tráilers dentro de la app, ajustes y reproducción."
+    "Plex: logos en las fichas de películas y series, Atrás vuelve directamente a los canales al salir de una película y evitamos que la pantalla se apague o salga el salvapantallas durante la reproducción.",
+    "Arreglada la actualización desde Ajustes: descarga y abre sola el instalador; si cancelas, vuelve a Ajustes y puedes reintentar sin descargar otra vez.",
+    "La pantalla de confirmación al salir de la app usa el estilo del changelog."
   ],
   "publishedAt": "2026-12-23"
 }

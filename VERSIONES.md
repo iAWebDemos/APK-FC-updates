@@ -83,3 +83,4 @@
 | 2.0.0-beta2 | 339 | latest.apk | Publicada (beta testers 22/12/2026) | Tráilers dentro de la app |
 | 2.0.0-beta2 | 341 | latest.apk | Publicada (beta testers 22/12/2026) | Tráilers dentro de la app y menú de reproducción actualizado |
 | 2.0.0-beta2 | 366 | latest.apk | Publicada (beta testers 23/12/2026) | Plex(Beta) y nuevo estilo en Películas/Series |
+| 2.0.0-beta2 | 369 | latest.apk | Publicada (beta testers 23/12/2026) | Plex: logos, Atrás y pantalla encendida; actualización y salida |
