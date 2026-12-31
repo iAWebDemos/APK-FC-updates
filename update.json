@@ -1,0 +1,14 @@
+{
+  "package": "com.fenix.home",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/iAWebDemos/APK-FC-updates@fctvos/FCTVoS.apk",
+  "sha256": "9197142169d14623a8643dd42c2c23d1970c82c9238571c4fe11f700e1ba39c3",
+  "size": 7010292,
+  "notes": [
+    "Actualizaciones automáticas y búsqueda manual en Ajustes > Sistema.",
+    "Botón Ajustes del mando abre los ajustes generales de Fire TV.",
+    "Fondo aleatorio 4K y botones del mando detectados según el mando."
+  ],
+  "publishedAt": "2026-12-31"
+}
